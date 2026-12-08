@@ -1,7 +1,7 @@
 # divinewton.com
 
 ## About this Project
-This is the full codebase for the official website of Divi Newton, accessible at https://www.divinewton.com. Personal portfolio website, made from scratch using HTML, CSS, and JavaScript. See all files and images here.
+This is the full codebase for Divi Newton’s archived portfolio, accessible at https://old.divinewton.com. Personal portfolio website, made from scratch using HTML, CSS, and JavaScript. See all files and images here.
 
 ## Recent Updates
 - Added new Gallery page with UI designs and visual art projects

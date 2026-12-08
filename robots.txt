@@ -1,3 +1,2 @@
 User-agent: *
-Disallow: /images/skills/
-Disallow: /images/other/
+Disallow: /
